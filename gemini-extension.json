@@ -1,0 +1,11 @@
+{
+  "name": "hausklasse",
+  "version": "1.0.0",
+  "description": "German energy certificates (Energieausweis) for homes: which one you need, what data, order status.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "hausklasse": {
+      "httpUrl": "https://hausklasse.com/mcp?src=gemini"
+    }
+  }
+}

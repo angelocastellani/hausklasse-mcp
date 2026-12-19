@@ -1,0 +1,16 @@
+{
+  "name": "hausklasse-mcp",
+  "description": "Hausklasse: German energy certificates (Energieausweis) for homes: which one you need, what data, order status.",
+  "owner": {
+    "name": "Shoshin Labs",
+    "email": "hello@hausklasse.com"
+  },
+  "plugins": [
+    {
+      "name": "hausklasse",
+      "source": "./",
+      "description": "German energy certificates (Energieausweis) for homes: which one you need, what data, order status.",
+      "version": "1.0.0"
+    }
+  ]
+}

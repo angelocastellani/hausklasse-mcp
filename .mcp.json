@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hausklasse": {
+      "type": "http",
+      "url": "https://hausklasse.com/mcp?src=plugin"
+    }
+  }
+}
